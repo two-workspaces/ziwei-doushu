@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/ziwei-doushu?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=ziwei-doushu)
 
-Your own Zi Wei Dou Shu (紫微斗数, Purple Star Astrology) site: enter a birth date and time and get a full twelve-palace chart, with AI readings in the Ni Haixia (倪海厦《天纪》) tradition from the model of your choice. It's built on the open-source charting engine [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) (MIT, 12k+ stars). The interface is in Chinese.
+Your own [Zi Wei Dou Shu](https://github.com/Renhuai123/ziwei-doushu) (紫微斗数, Purple Star Astrology) site: enter a birth date and time and get a full twelve-palace chart, with AI readings in the Ni Haixia (倪海厦《天纪》) tradition from the model of your choice. It's built on the open-source charting engine [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) (MIT, 12k+ stars). The interface is in Chinese.
 
 ## Screenshots
 
